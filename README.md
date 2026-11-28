@@ -1,6 +1,6 @@
-# Dotify
+# Whether-weather
 
-A web client for our music streaming service.
+A web client for a weather website. 
 
 ## Getting Started
 
@@ -24,3 +24,7 @@ Hot reloading is enabled, so any changes you make to your files will be reflecte
 
 * [Eleventy](https://www.11ty.dev/)
 * [Bulma](https://bulma.io/)
+
+## Attributes
+Weather icons by iconixar from Flaticon 
+https://www.flaticon.com/packs/weather-161?word=weather
