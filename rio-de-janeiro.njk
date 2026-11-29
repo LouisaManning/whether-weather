@@ -1,0 +1,104 @@
+---
+layout: layout.njk
+title: Rio De Janeiro
+cityTitle: Rio De Janeiro Today
+weatherImage: /images/rainy.png
+cityDescription: The weather in Rio De Janeiro today
+cityPath: /rio-de-janeiro
+maxTemperature: 26°C
+maxWindSpeed: 26 km/h
+cityNowTemperature: 24°C
+cityNowWindSpeed: 12 km/h
+---
+
+{% include "city-card-component.njk" %}
+
+<div class="column is-8">
+  <div class="box has-text-centered">
+    <p class="is-size-4 has-text-weight-bold">Right Now</p>
+    <p class="is-size-5">Temperature: {{ cityNowTemperature }}</p>
+    <p class="is-size-5">Wind Speed: {{ cityNowWindSpeed }}</p>
+  </div>
+  <table class="table is-fullwidth">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Weather</th>
+        <th>Conditions</th>
+        <th>Temperature</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Today</td>
+        <td>
+          <figure class="image is-48x48">
+            <img src="/images/rainy.png" alt="Rainy">
+          </figure>
+        </td>
+        <td>90% Chance of Rain</td>
+        <td>22°C - 26°C</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>
+          <figure class="image is-48x48">
+            <img src="/images/rainy.png" alt="Rainy">
+          </figure>
+        </td>
+        <td>70% Chance of Rain</td>
+        <td>23°C - 28°C</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>
+          <figure class="image is-48x48">
+            <img src="/images/rainy.png" alt="Rainy">
+          </figure>
+        </td>
+        <td>75% Chance of Rain</td>
+        <td>24°C - 34°C</td>
+      </tr>
+      <tr>
+        <td>Thursday</td>
+        <td>
+          <figure class="image is-48x48">
+            <img src="/images/storm.png" alt="Storm">
+          </figure>
+        </td>
+        <td>Stormy</td>
+        <td>22°C - 27°C</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>
+          <figure class="image is-48x48">
+            <img src="/images/storm.png" alt="Storm">
+          </figure>
+        </td>
+        <td>Stormy</td>
+        <td>21°C - 25°C</td>
+      </tr>
+      <tr>
+        <td>Saturday</td>
+        <td>
+          <figure class="image is-48x48">
+            <img src="/images/rainy.png" alt="Rainy">
+          </figure>
+        </td>
+        <td>75% Chance of Rain</td>
+        <td>21°C - 27°C</td>
+      </tr>
+      <tr>
+        <td>Sunday</td>
+        <td>
+          <figure class="image is-48x48">
+            <img src="/images/rainy.png" alt="Rainy">
+          </figure>
+        </td>
+        <td>85% Chance of Rain</td>
+        <td>23°C - 29°C</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
