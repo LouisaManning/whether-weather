@@ -26,7 +26,7 @@ body {
 .navbar-item img{
     max-height: 3rem;
 }
-footer { 
+.footer { 
   background: var(--footer-background);
   color: var(--footer-text);
 }
