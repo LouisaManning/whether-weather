@@ -2,9 +2,25 @@
   --background: #DDEFFA;
   --text: #1F3A4D;
   --accent: #F5A65B;
+  --nav-background: #FFFFFF;
+  --nav-text: #1F3A4D;
+  --footer-background: #4A90C2;
+  --footer-text: #FFFFFF;
 }
 body {
   background: var(--background);
   color: var(--text);
   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.navbar { 
+  background: var(--nav-background);
+  color: var(--nav-text);
+}
+.footer { 
+  background: var(--footer-background);
+  color: var(--footer-text);
+}
+.navbar-item.is-active{
+  background: var(--accent);
+  color: var(--nav-text);  
 }
