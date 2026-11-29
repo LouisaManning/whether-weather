@@ -7,11 +7,18 @@ cityDescription: The weather in Cork right now
 cityPath: /cork
 maxTemperature: 12°C
 maxWindSpeed: 15 km/h
+cityNowTemperature: 10°C
+cityNowWindSpeed: 10 km/h
 ---
 
 {% include "city-card-component.njk" %}
 
 <div class="column is-8">
+  <div class="box has-text-centered">
+    <p class="is-size-4">Right Now</p>
+    <p class="is-size-5">Temperature: {{ cityNowTemperature }}</p>
+    <p class="is-size-5">Wind Speed: {{ cityNowWindSpeed }}</p>
+  </div>
   <table class="table is-fullwidth">
     <thead>
       <tr>
