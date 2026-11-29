@@ -30,3 +30,6 @@ body {
   background: var(--footer-background);
   color: var(--footer-text);
 }
+.table {
+    table-layout: fixed;
+}
