@@ -2,8 +2,8 @@
   --background: #DDEFFA;
   --text: #1F3A4D;
   --accent: #F5A65B;
-  --nav-background: #FFFFFF;
-  --nav-text: #1F3A4D;
+  --nav-background: #4A90C2;
+  --nav-text: #FFFFFF;
   --footer-background: #4A90C2;
   --footer-text: #FFFFFF;
 }
@@ -16,11 +16,17 @@ body {
   background: var(--nav-background);
   color: var(--nav-text);
 }
-.footer { 
-  background: var(--footer-background);
-  color: var(--footer-text);
+.navbar-item { 
+  color: var(--nav-text);
 }
 .navbar-item.is-active{
   background: var(--accent);
   color: var(--nav-text);  
+}
+.navbar-item img{
+    max-height: 3rem;
+}
+footer { 
+  background: var(--footer-background);
+  color: var(--footer-text);
 }
