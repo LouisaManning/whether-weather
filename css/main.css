@@ -1,0 +1,10 @@
+:root {
+  --background: #DDEFFA;
+  --text: #1F3A4D;
+  --accent: #F5A65B;
+}
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
