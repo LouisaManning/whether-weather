@@ -11,25 +11,25 @@
     </div>
     <div id="navbarMenu" class="navbar-menu">
       <div class="navbar-end">
-        <a href="/" class="navbar-item is-active">
+        <a href="/" class="navbar-item {% if page.url == '/' %}is-active{% endif %}">
           Home
         </a>
-        <a href="/cork" class="navbar-item">
+        <a href="/cork" class="navbar-item {% if page.url == '/cork/' %}is-active{% endif %}">
           Cork
         </a>
-        <a href="/london" class="navbar-item">
+        <a href="/london" class="navbar-item {% if page.url == '/london/' %}is-active{% endif %}">
           London
         </a>
-        <a href="/new-york" class="navbar-item">
+        <a href="/new-york" class="navbar-item {% if page.url == '/new-york/' %}is-active{% endif %}">
           New York
         </a>
-        <a href="/tokyo" class="navbar-item">
+        <a href="/tokyo" class="navbar-item {% if page.url == '/tokyo/' %}is-active{% endif %}">
           Tokyo
         </a>
-        <a href="/sydney" class="navbar-item">
+        <a href="/sydney" class="navbar-item {% if page.url == '/sydney/' %}is-active{% endif %}">
           Sydney
         </a>
-        <a href="/rio-de-janeiro" class="navbar-item">
+        <a href="/rio-de-janeiro" class="navbar-item {% if page.url == '/rio-de-janeiro/' %}is-active{% endif %}">
           Rio de Janeiro
         </a>
       </div>
